@@ -1,0 +1,1 @@
+# Format: username|gameMode|score|correctAnswers|totalQuestions|category|difficulty|timestamp
